@@ -1,0 +1,22 @@
+﻿{
+  "name": "com.vtf.contentframework",
+  "version": "0.1.0",
+  "displayName": "Content Framework",
+  "description": "A robust, data-driven content management architecture. Features JSON-based hot reloading, memory-safe async loading, and support for Text, Image, Audio, and Video binding.",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.cysharp.unitask": "2.5.0"
+  },
+  "keywords": [
+    "content",
+    "json",
+    "hot-reload",
+    "architecture",
+    "binding"
+  ],
+  "author": {
+    "name": "Nick Tan",
+    "email": "lizhang.tan@virtualtechfrontier.com"
+  }
+}
